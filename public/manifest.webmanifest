@@ -1,0 +1,41 @@
+{
+  "name": "FindMate - Smart Lost & Found",
+  "short_name": "FindMate",
+  "description": "AI-Powered Lost and Found Matching System using Gemini AI",
+  "theme_color": "#0A0E17",
+  "background_color": "#0A0E17",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "lang": "en",
+  "categories": ["utilities", "social"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Report Lost Item",
+      "short_name": "Report Lost",
+      "description": "Quickly report a lost item",
+      "url": "/report/new",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}

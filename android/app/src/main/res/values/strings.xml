@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FindMate</string>
+    <string name="title_activity_main">FindMate</string>
+    <string name="package_name">ai.findmate.app</string>
+    <string name="custom_url_scheme">ai.findmate.app</string>
+    <string name="server_client_id">386658954192-vu3oo2l413tt2j0fr3fhjm5c5udtv2n0.apps.googleusercontent.com</string>
+</resources>
